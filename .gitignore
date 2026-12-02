@@ -1,0 +1,18 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Local secrets & runtime temp
+.env
+.env.*
+!.env.example
+.agent-tmp/
+.devflow/
